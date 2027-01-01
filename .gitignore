@@ -32,6 +32,10 @@ build/
 # Logs
 *.log
 
+# Vercel local link metadata
+.vercel/
+**/.vercel/
+
 # Local datasets (never commit large datasets)
 test2017/
 train_3/

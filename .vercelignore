@@ -1,0 +1,10 @@
+NST_Code/
+Demo_IO_Images/
+code.ipynb
+Procfile
+Procfile.txt
+render.yaml
+requirements.txt
+runtime.txt
+README.md
+*.pth
