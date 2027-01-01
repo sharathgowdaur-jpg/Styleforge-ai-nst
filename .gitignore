@@ -1,0 +1,57 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.secret
+
+# OS & editor files
+.DS_Store
+**/.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+**/.vscode/
+.idea/
+**/.idea/
+
+# Python cache & virtual environments
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Logs
+*.log
+
+# Local datasets (never commit large datasets)
+test2017/
+train_3/
+coco2017/
+wikiart/
+
+# User uploads (keep directory, ignore contents)
+NST_Code/static/uploads/*
+!NST_Code/static/uploads/.gitkeep
+
+# Temporary / local training runs & logs (keep final_exp/decoder_final.pth for deployment)
+NST_Code/experiment/*
+!NST_Code/experiment/final_exp/
+NST_Code/experiment/final_exp/*
+!NST_Code/experiment/final_exp/decoder_final.pth
+
+# Checkpoints generated during local training
+optimizer_*.pth
+decoder_[0-9]*.pth
+output_*.png
+sample_iter_*.png
+args.txt
+options.txt
