@@ -62,7 +62,7 @@ class VGGEncoder(nn.Module):
         )
         if map_location is None:
             map_location = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-        self.vgg.load_state_dict(torch.load(vgg_path, map_location=map_location))
+        self.vgg.load_state_dict(torch.load(vgg_path, map_location=map_location, weights_only=False))
         self.vgg = nn.Sequential(*list(self.vgg.children())[:31])
         enc_layers = list(self.vgg.children())
         self.enc_1 = nn.Sequential(*enc_layers[:4])

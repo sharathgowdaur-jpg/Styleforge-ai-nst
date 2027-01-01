@@ -59,7 +59,7 @@ DECODER_PATH = Path(
 
 encoder = VGGEncoder(str(VGG_PATH), map_location=device).to(device)
 decoder = Decoder().to(device)
-decoder.load_state_dict(torch.load(str(DECODER_PATH), map_location=device))
+decoder.load_state_dict(torch.load(str(DECODER_PATH), map_location=device, weights_only=False))
 
 encoder.eval()
 decoder.eval()
